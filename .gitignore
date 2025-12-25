@@ -1,0 +1,13 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# macOS
+.DS_Store
+
+# local python venv for image conversion
+.venv*/
+
+# build artifacts
+/build/
+/out*/
